@@ -1,0 +1,6 @@
+Subject:Diseño de base de datos
+Teacher:  Ing. Braulio Davila Apaza
+Ejercicios sobre la identificación de datos e información sobre actividad o sitios de servicio y ventas.
+--------Revisar el word (ahi estan hay dos cuadros ---Duolingo y venta de online de skincare)
+
+Trabajo de sobre el analisis de dos casos: Entidad y relación.
